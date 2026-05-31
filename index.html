@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday Surprise 🎉</title>
+
+<style>
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(-45deg, #ff9a9e, #fad0c4, #fbc2eb, #a18cd1);
+  background-size: 400% 400%;
+  animation: bg 10s ease infinite;
+}
+
+@keyframes bg {
+  0% {background-position: 0% 50%;}
+  50% {background-position: 100% 50%;}
+  100% {background-position: 0% 50%;}
+}
+
+.card {
+  background: rgba(255,255,255,0.92);
+  padding: 50px;
+  border-radius: 25px;
+  text-align: center;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.25);
+  z-index: 2;
+}
+
+h1 {
+  font-size: 50px;
+  color: #ff4d6d;
+  text-shadow: 0 0 15px rgba(255,77,109,0.5);
+}
+
+p {
+  font-size: 20px;
+}
+
+button {
+  margin-top: 20px;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 15px;
+  background: #ff4d6d;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.1);
+  background: #ff2e63;
+}
+
+/* confetti effect */
+.confetti {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  background: red;
+  top: -10px;
+  animation: fall 5s linear infinite;
+}
+
+@keyframes fall {
+  to { transform: translateY(110vh) rotate(360deg); }
+}
+
+.confetti:nth-child(1){left:10%; background:#ff4d6d;}
+.confetti:nth-child(2){left:20%; background:#ffd166;}
+.confetti:nth-child(3){left:30%; background:#06d6a0;}
+.confetti:nth-child(4){left:40%; background:#118ab2;}
+.confetti:nth-child(5){left:50%; background:#ef476f;}
+.confetti:nth-child(6){left:60%; background:#ffd166;}
+.confetti:nth-child(7){left:70%; background:#06d6a0;}
+.confetti:nth-child(8){left:80%; background:#ff4d6d;}
+.confetti:nth-child(9){left:90%; background:#118ab2;}
+
+</style>
+</head>
+
+<body>
+
+<div class="confetti"></div>
+<div class="confetti"></div>
+<div class="confetti"></div>
+<div class="confetti"></div>
+<div class="confetti"></div>
+<div class="confetti"></div>
+<div class="confetti"></div>
+<div class="confetti"></div>
+<div class="confetti"></div>
+
+<div class="card">
+  <h1>🎉 Happy Birthday!</h1>
+  <p>This is your special surprise website 💖</p>
+  <button onclick="alert('🎂 You deserve happiness, love, and success! 🎉')">
+    Open Surprise
+  </button>
+</div>
+
+</body>
+</html>
